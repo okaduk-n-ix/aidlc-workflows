@@ -1,0 +1,18 @@
+core/tools/aidlc-orchestrate.ts
+  h_72ba412df424ee 10403-10410,10467-10468,10485,10487
+docs/guide/workshop-mode.md
+  h_72ba412df424ee 584-585
+tests/integration/t327-team-dispatcher.test.ts
+  h_72ba412df424ee 890,893,915,924,939-940,956-1017,1229
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "448b6ab7f80910222d52d83eb2bcfac93b768d12",
+  "prompts": {},
+  "humans": {
+    "h_72ba412df424ee": {
+      "author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
