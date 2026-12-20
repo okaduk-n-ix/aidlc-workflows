@@ -1,0 +1,18 @@
+core/aidlc-common/stages/initialization/workspace-detection.md
+  h_72ba412df424ee 72
+core/tools/aidlc-utility.ts
+  h_72ba412df424ee 8033
+tests/unit/t203-nested-workspace-detection.test.ts
+  h_72ba412df424ee 72,376-399
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d073f6c25345850282700cfa93b1560c7ec6191f",
+  "prompts": {},
+  "humans": {
+    "h_72ba412df424ee": {
+      "author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
