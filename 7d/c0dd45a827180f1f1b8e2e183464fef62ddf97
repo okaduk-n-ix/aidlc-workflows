@@ -1,0 +1,18 @@
+core/tools/aidlc-utility.ts
+  h_72ba412df424ee 10263,10295,10323,10337-10342,10344-10355,10357,10379,10381,10384
+tests/integration/t165-intent-create-p4.test.ts
+  h_72ba412df424ee 44,1085-1088,1130-1131,1218,1222,1287,1311,1322,1347,1360,1368,1382,1472-1525,2834-2837,2842,2857-2875,2899,2911
+tests/unit/t-plan-closed.test.ts
+  h_72ba412df424ee 293,299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7dc0dd45a827180f1f1b8e2e183464fef62ddf97",
+  "prompts": {},
+  "humans": {
+    "h_72ba412df424ee": {
+      "author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
