@@ -1,0 +1,46 @@
+core/knowledge/aidlc-shared/audit-format.md
+  h_72ba412df424ee 170,174
+core/tools/aidlc-lib.ts
+  h_72ba412df424ee 39199
+core/tools/aidlc-recorded-switches.ts
+  h_72ba412df424ee 455-456,462
+core/tools/aidlc-settings.ts
+  h_72ba412df424ee 39,46-47
+docs/guide/01-getting-started.md
+  h_72ba412df424ee 446,448
+docs/guide/12-cli-commands.md
+  h_72ba412df424ee 2529-2530,2577,2586,2595-2596,4289-4292
+docs/guide/13-customization.md
+  h_72ba412df424ee 629,653,655
+docs/guide/18-install-and-lifecycle.md
+  h_72ba412df424ee 1015,1022-1023
+docs/guide/workflow-profiles.md
+  h_72ba412df424ee 66-71
+docs/reference/11-contributing.md
+  h_72ba412df424ee 377,379
+docs/reference/15-stage-definition.md
+  h_72ba412df424ee 613-618
+tests/harness/runner-profile.ts
+  h_72ba412df424ee 311
+tests/unit/t-back-on-clears-your-own-switch.test.ts
+  h_72ba412df424ee 58,185-199
+tests/unit/t-collaborators-switch.test.ts
+  h_72ba412df424ee 141-160
+tests/unit/t-recorded-switch-notices.test.ts
+  h_72ba412df424ee 419-421,434-436
+tests/unit/t295-config-choices.test.ts
+  h_72ba412df424ee 797-815
+tests/unit/t337-ceremony-policy.test.ts
+  h_72ba412df424ee 89-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "19334dbc97a92c8c8f721d6411313780952fd8f4",
+  "prompts": {},
+  "humans": {
+    "h_72ba412df424ee": {
+      "author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
