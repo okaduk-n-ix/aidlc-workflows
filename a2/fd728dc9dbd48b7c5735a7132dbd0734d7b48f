@@ -1,0 +1,20 @@
+core/tools/aidlc-init.ts
+  h_72ba412df424ee 3242,3421
+core/tools/aidlc-testing-posture.ts
+  h_72ba412df424ee 2871-2875,2878-2880,2883-2884,2898
+tests/unit/t-code-generation-resume.test.ts
+  h_72ba412df424ee 1077-1114,1190-1230
+tests/unit/t296-config-setup-walk.test.ts
+  h_72ba412df424ee 229,719,972-973
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a2fd728dc9dbd48b7c5735a7132dbd0734d7b48f",
+  "prompts": {},
+  "humans": {
+    "h_72ba412df424ee": {
+      "author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
