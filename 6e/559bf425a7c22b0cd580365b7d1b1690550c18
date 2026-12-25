@@ -1,0 +1,16 @@
+core/tools/aidlc-init.ts
+  h_72ba412df424ee 388-389,2410,2421-2422,2782,2814-2815,2817-2819,3627
+tests/unit/t296-config-setup-walk.test.ts
+  h_72ba412df424ee 314-317,785-869
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6e559bf425a7c22b0cd580365b7d1b1690550c18",
+  "prompts": {},
+  "humans": {
+    "h_72ba412df424ee": {
+      "author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
