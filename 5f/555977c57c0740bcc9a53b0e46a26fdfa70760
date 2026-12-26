@@ -1,0 +1,21 @@
+core/knowledge/aidlc-shared/audit-format.md
+  s_be28758b022c35::t_6f8407fd7bfdb2 276,362
+tests/unit/t28-audit-event-sync.test.ts
+  s_be28758b022c35::t_69c3a1d4adae1c 5-7,32-35,39-40,94-115,167-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5f555977c57c0740bcc9a53b0e46a26fdfa70760",
+  "prompts": {},
+  "sessions": {
+    "s_be28758b022c35": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "597c9176-c46c-486c-b76f-9a7db5aeea82",
+        "model": "claude-sonnet-5.5"
+      },
+      "human_author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
