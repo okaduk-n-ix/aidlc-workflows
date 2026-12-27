@@ -1,0 +1,18 @@
+core/tools/aidlc-init.ts
+  h_72ba412df424ee 444,12829-12834,12854
+core/tools/aidlc-recorded-switches.ts
+  h_72ba412df424ee 673-675,695-702,759,795
+tests/unit/t-back-on-clears-your-own-switch.test.ts
+  h_72ba412df424ee 633-739
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "739fe4a136ed9eac10732b5e716982f0a454aafa",
+  "prompts": {},
+  "humans": {
+    "h_72ba412df424ee": {
+      "author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
