@@ -1,0 +1,19 @@
+core/aidlc-common/protocols/stage-definition.md
+  s_be28758b022c35::t_9ff2ca0db82ebc 11-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0cefb46f0d0481a97b46f0ffff7a8b76e01c6575",
+  "prompts": {},
+  "sessions": {
+    "s_be28758b022c35": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "597c9176-c46c-486c-b76f-9a7db5aeea82",
+        "model": "claude-sonnet-5.5"
+      },
+      "human_author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
