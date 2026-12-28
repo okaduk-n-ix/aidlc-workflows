@@ -1,0 +1,22 @@
+AGENTS.md
+  h_72ba412df424ee 256
+core/aidlc-common/protocols/stage-definition.md
+  h_72ba412df424ee 11-13
+docs/harness-engineering/08-construction-and-swarm.md
+  h_72ba412df424ee 244
+docs/reference/11-contributing.md
+  h_72ba412df424ee 503
+tests/unit/t-comment-pointer-lint.test.ts
+  h_72ba412df424ee 10-15,28,56-61,97-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2a1fac13799cb8b109eac4572dc3ea8a7510797c",
+  "prompts": {},
+  "humans": {
+    "h_72ba412df424ee": {
+      "author": "Oleksandr Kaduk <371221379+okaduk-n-ix@users.noreply.github.com>"
+    }
+  }
+}
